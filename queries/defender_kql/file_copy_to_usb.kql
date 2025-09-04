@@ -1,0 +1,3 @@
+DeviceFileEvents
+| where FolderPath startswith "E:\\" or FolderPath startswith "F:\\"
+| where FileName matches regex @".*\.(docx|xlsx|pdf|pptx)$"

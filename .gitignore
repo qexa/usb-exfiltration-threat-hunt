@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+*.evtx
+*.zip
+__pycache__/
+.vscode/
+.idea/
+*.ps1-output/
+*.tmp
+assets/screenshots/*
+!assets/screenshots/.keep

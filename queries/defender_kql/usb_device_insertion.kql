@@ -1,0 +1,3 @@
+DeviceEvents
+| where ActionType == "DeviceMounted"
+| where AdditionalFields contains "USB"
